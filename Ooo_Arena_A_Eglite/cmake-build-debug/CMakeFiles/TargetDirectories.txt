@@ -1,0 +1,3 @@
+C:/Users/BigRo/Downloads/c++/course work/Ooo_Arena_A_Eglite/cmake-build-debug/CMakeFiles/OOO_Arena.dir
+C:/Users/BigRo/Downloads/c++/course work/Ooo_Arena_A_Eglite/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/BigRo/Downloads/c++/course work/Ooo_Arena_A_Eglite/cmake-build-debug/CMakeFiles/rebuild_cache.dir
