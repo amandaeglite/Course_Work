@@ -1,0 +1,13 @@
+~~~ REPORT ~~~
+Gold: 95
+
+Party:
+ - Finn | Lvl 3 | HP 130/130
+
+Battle log:
+ * Recruited Finn (Lumpy space)
+ * Defeated Gunter
+ * Defeated Earl of Lemongrab
+ * Defeated Ice King
+ * Bought Nightosphere elixir
+ * Finn used Candy potion
